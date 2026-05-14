@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Personal</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            color:white;
+        }
+
+        header{
+            text-align:center;
+            padding:40px;
+            background-color: rgba(0,0,0,0.3);
+        }
+
+        header img{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+            border:5px solid white;
+        }
+
+        h1{
+            margin-top:15px;
+            font-size:40px;
+        }
+
+        .contenedor{
+            width:80%;
+            margin:auto;
+            padding:20px;
+        }
+
+        .tarjeta{
+            background-color: rgba(255,255,255,0.15);
+            padding:20px;
+            margin:20px 0;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        h2{
+            color:yellow;
+        }
+
+        ul{
+            list-style:none;
+            padding:0;
+        }
+
+        li{
+            padding:5px;
+        }
+
+        .galeria{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .galeria img{
+            width:250px;
+            border-radius:15px;
+            transition:0.3s;
+        }
+
+        .galeria img:hover{
+            transform:scale(1.05);
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background-color: rgba(0,0,0,0.3);
+            margin-top:30px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="mifoto.jpg" alt="Foto de perfil">
+
+        <h1>Luis Rodriguez Chavarria</h1>
+
+        <p>Bienvenido a mi página personal 😄</p>
+    </header>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <h2>📌 Información Personal</h2>
+
+            <p><strong>Nombre:</strong> Luis Rodriguez Chavarria</p>
+            <p><strong>Edad:</strong> 20 años</p>
+            <p><strong>Carrera:</strong> Ingeniería de Sistemas</p>
+            <p><strong>Universidad:</strong> Salesiana de Bolivia</p>
+        </div>
+
+        <div class="tarjeta">
+            <h2>🎵 Música Favorita</h2>
+
+            <ul>
+                <li>Rock</li>
+                <li>Pop</li>
+                <li>Reggaetón</li>
+                <li>Electrónica</li>
+            </ul>
+        </div>
+
+        <div class="tarjeta">
+            <h2>🎬 Películas Favoritas</h2>
+
+            <ul>
+                <li>Avengers</li>
+                <li>Interstellar</li>
+                <li>Rápidos y Furiosos</li>
+                <li>Spider-Man</li>
+            </ul>
+        </div>
+        <div class="tarjeta">
+            <h2>😊 ¿Cómo soy?</h2>
+
+            <p>Soy una persona responsable, creativa y dedicada.
+                Me gusta aprender nuevas tecnologías, trabajar en equipo
+                y mejorar cada día tanto personal como profesionalmente.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <h2>⚽ Hobbies</h2>
+
+            <ul>
+                <li>Jugar videojuegos 🎮</li>
+                <li>Escuchar música 🎧</li>
+                <li>Viajar ✈️</li>
+                <li>Programar 💻</li>
+            </ul>
+        </div>
+        <div class="tarjeta">
+            <h2>🎯 Misión</h2>
+
+            <p>
+                Mi misión es desarrollarme profesionalmente en el área
+                tecnológica, adquiriendo nuevos conocimientos y utilizando
+                mis habilidades para crear soluciones útiles e innovadoras.
+            </p>
+        </div>
+        <div class="tarjeta">
+            <h2>🚀 Visión</h2>
+
+            <p>
+                Mi visión es convertirme en un profesional exitoso,
+                reconocido por mi responsabilidad, creatividad y capacidad
+                para enfrentar nuevos desafíos tecnológicos.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <h2>📸 Imágenes que me representan</h2>
+
+            <div class="galeria">
+
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1000&auto=format&fit=crop" alt="Programación">
+
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=1000&auto=format&fit=crop" alt="Música">
+
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1000&auto=format&fit=crop" alt="Videojuegos">
+
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 - Mi Página Personal</p>
+    </footer>
+
+</body>
+</html>
